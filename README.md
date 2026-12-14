@@ -16,15 +16,19 @@ NXCR is an experimental Nintendo Switch homebrew background recorder for **Atmos
 
 The Android companion, network remote control and controller-input visualiser are **not** in v0.4.1.
 
-## Installation (once the beta is released)
+## Installation — published experimental Beta 1
 
 1. Back up existing video recordings, settings and any previous recorder sysmodule.
-2. Download the **NXCR installation ZIP** from [Releases](../../releases), not GitHub's automatic source archive.
+2. Download **NXCR-v0.4.1-beta.1-install.zip** from the [published Beta 1 release](https://github.com/BaskingLeaf/NXCR/releases/tag/v0.4.1-beta.1), not GitHub's automatic source archive.
 3. Copy the ZIP's `atmosphere/` and `switch/` folders to the root of your Switch microSD.
 4. Restart Atmosphère, start a compatible game and choose **NXCR** in Tesla.
 5. Test a short recording, turn recording off, and verify the resulting MKV plays with picture and audio.
 
-**Recorder conflict:** NXCR uses Atmosphère title ID `00FF0000A53BB667`; back up and replace *only* that folder when updating an older build, and disable competing applications using the exclusive `grc:d` capture service. Do not delete your entire `atmosphere/contents/` directory.
+**Recorder conflict:** NXCR uses Atmosphère title ID `00FF0000A53BB667`; back up and replace *only* that folder when updating an older NXCR or SysDVR-SD-derived build. Do not delete your entire `atmosphere/contents/` directory.
+
+**Already have SysDVR?** Upstream SysDVR is normally installed at `atmosphere/contents/00FF0000A53BB665/`—a **different** title ID. The folders can remain stored on the same SD card, but NXCR and SysDVR must **not run simultaneously** because both use the exclusive `grc:d` capture service. To try NXCR, back up SysDVR and move **only** `00FF0000A53BB665` outside `atmosphere/contents/` (or otherwise disable SysDVR's autoboot), then restart Atmosphère. To switch back, disable/move only NXCR's `00FF0000A53BB667` sysmodule folder, restore SysDVR's folder, and restart. Keep your recordings and settings; do not move unrelated sysmodules.
+
+NXCR's focus is recording to microSD and it does **not** replace SysDVR's PC streaming functions.
 
 ## Known limitations
 
